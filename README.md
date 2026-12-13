@@ -11,6 +11,7 @@ Una API en Java 21 y Spring Boot:
 | Método | Ruta | Descripción |
 |---|---|---|
 | GET | `/hola` | Saludo con la versión, el entorno y el pod que responde |
+| GET | `/chao` | Despedida con los mismos datos |
 | GET | `/actuator/health/liveness` | Sonda de vida |
 | GET | `/actuator/health/readiness` | Sonda de disponibilidad |
 
