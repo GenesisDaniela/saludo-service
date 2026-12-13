@@ -1,0 +1,5 @@
+{{ .Chart.Name }} {{ include "saludo.version" . }} desplegado como {{ include "saludo.fullname" . }}.
+
+Para probarlo:
+  kubectl -n {{ .Release.Namespace }} port-forward svc/{{ include "saludo.fullname" . }} 8081:{{ .Values.service.port }}
+  curl http://localhost:8081/hola

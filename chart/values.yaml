@@ -1,0 +1,29 @@
+image:
+  repository: ghcr.io/genesisdaniela/saludo-service
+  tag: ""
+  pullPolicy: IfNotPresent
+
+config:
+  SALUDO_ENTORNO: default
+
+service:
+  port: 80
+
+replicaCount: 1
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    memory: 384Mi
+
+autoscaling:
+  enabled: false
+  minReplicas: 2
+  maxReplicas: 4
+  targetCPUUtilizationPercentage: 78
+
+podDisruptionBudget:
+  enabled: false
+  minAvailable: 1
