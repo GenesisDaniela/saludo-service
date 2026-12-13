@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: saludo-service
+
+server:
+  port: 8080
+
+saludo:
+  entorno: local
+  version: sin-version
+  pod: sin-pod
+
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true
