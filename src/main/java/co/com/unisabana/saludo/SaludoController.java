@@ -17,6 +17,11 @@ public class SaludoController {
         return responder("Hola");
     }
 
+    @GetMapping("/chao")
+    public Saludo chao() {
+        return responder("Chao");
+    }
+
     private Saludo responder(String mensaje) {
         return new Saludo(mensaje, propiedades.version(), propiedades.entorno(), propiedades.pod());
     }
