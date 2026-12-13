@@ -32,6 +32,13 @@ class SaludoControllerTest {
     }
 
     @Test
+    void chaoSeDespide() throws Exception {
+        mvc.perform(get("/chao"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.mensaje").value("Chao"));
+    }
+
+    @Test
     void lasRutasDeLasSondasExisten() throws Exception {
         mvc.perform(get("/actuator/health/liveness")).andExpect(status().isOk());
         mvc.perform(get("/actuator/health/readiness")).andExpect(status().isOk());
